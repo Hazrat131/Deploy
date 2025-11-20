@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(../assets/istockphoto-636032262-612x612.jpg);
+}
+section {
+    padding: 80px 10%;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background: #ffffff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    padding: 10px;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+.logo{
+    font-size: 50px;
+}
+
+.quote-btn {
+    background: #FF9D00;
+    padding: 12px 13px;
+    width: -1px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    margin-right: 240px;
+}
+
+
+.hero {
+    height: 90vh;
+    background: url(../images/istockphoto-636032262-612x612.jpg) center/cover no-repeat;
+    position: relative;
+    color: #fff;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin: 0;
+    font-weight: 900;
+}
+.hero-content p {
+    font-size: 22px;
+}
+
+
+.team-section h2 {
+    font-size: 40px;
+    text-align: center;
+    font-weight: 900;
+}
+.team-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+.team-card {
+    text-align: center;
+}
+.team-card img {
+    width: 100%;
+    border-radius: 6px;
+    filter: grayscale(80%);
+}
+.team-card h3 {
+    margin: 15px 0 5px;
+}
+.team-card p {
+    color: #FF9D00;
+    font-weight: bold;
+}
+img{
+    width: 50%;
+    height: 50%;
+}
+
+.services {
+    background: #0a0f36;
+    color: #fff;
+    text-align: center;
+}
+.services h2 {
+    font-size: 38px;
+    font-weight: 800;
+}
+.service-boxes {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.service-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #000;
+}
+.service-card img {
+    width: 100%;
+}
+.service-card h4 {
+    background: #FF9D00;
+    padding: 12px;
+    margin: 0;
+}
